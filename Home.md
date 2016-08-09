@@ -7,6 +7,6 @@
  * eigene TinyMCE Plugins einbinden
 
 ## Troubleshooting 
- * Modul kann nicht geladen werden oder deaktiviert sich von selbst.
- * Smarty Tags werden beim Speichern zerstört
+ * [Modul kann nicht geladen werden oder deaktiviert sich von selbst.](https://github.com/vanilla-thunder/bla-tinymce/wiki/Troubleshooting#kannnichtgeladenwerden)
+ * [Smarty Tags werden beim Speichern zerstört](https://github.com/vanilla-thunder/bla-tinymce/wiki/Troubleshooting#smartytags)
 
