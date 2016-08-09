@@ -1,4 +1,4 @@
-# [Modul kann nicht geladen werden oder deaktiviert sich von selbst.](#kannnichtgeladenwerden)
+# Modul kann nicht geladen werden oder deaktiviert sich von selbst.
 ### 1. Als erstes muss die Ordnerstruktur geprüft werden:
 [[https://github.com/vanilla-thunder/bla-tinymce/blob/wiki/troubleshooting_ordnerstruktur.jpg|alt=Ordnerstruktur]]  
 Wichtig ist folgendes:
