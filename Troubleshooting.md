@@ -14,7 +14,7 @@ und tmp/ leeren
 
 In 99% der Fälle funktioniert ab jetzt alles. Falls nicht, am besten im Forum melden oder mich per E-Mail kontaktieren.
 
-# [Smarty Tags werden beim Speichern zerstört](#smartytags)
+# Smarty Tags werden beim Speichern zerstört
 Dann bitte ein mal den Browser Cache leeren und erneut / in einem anderen Browser probieren.
 
 Wenn das Problem weiterhin auftritt, dann konnte TinyMCE nicht korrekt eingebunden werden.
