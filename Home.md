@@ -8,5 +8,5 @@
 
 ## Troubleshooting 
  * [Modul kann nicht geladen werden oder deaktiviert sich von selbst.](https://github.com/vanilla-thunder/bla-tinymce/wiki/Troubleshooting#kannnichtgeladenwerden)
- * [Smarty Tags werden beim Speichern zerstört](https://github.com/vanilla-thunder/bla-tinymce/wiki/Troubleshooting#smartytags)
+ * [Smarty Tags werden beim Speichern zerstört](https://github.com/vanilla-thunder/bla-tinymce/wiki/Troubleshooting#user-content-smarty-tags-werden-beim-speichern-zerstört)
 
