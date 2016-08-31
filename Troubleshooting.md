@@ -9,7 +9,9 @@ Wenn das Modul per FTP/SFTP hochgeladen wurde, sollten die Datenzugriffsrechte g
 664 für Dateien und 775 für Ordner sollte passen.
 
 ### 3. Modul-Cache leeren:
-folgende SQL Query ausführen: ``DELETE FROM oxconfig WHERE oxvarname = 'aDisabledModules'``
+folgende SQL Queries ausführen:   
+``DELETE FROM oxconfig WHERE oxvarname = 'aDisabledModules';``  
+``DELETE FROM oxconfig WHERE oxvarname = 'aModulePaths';``  
 und tmp/ leeren
 
 In 99% der Fälle funktioniert ab jetzt alles. Falls nicht, am besten im Forum melden oder mich per E-Mail kontaktieren.
